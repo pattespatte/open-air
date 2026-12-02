@@ -30,7 +30,7 @@ export const RUNG_LABELS = {
     fr: 'Petits avions / avions de ligne', de: 'Kleine Flugzeuge / Propellermaschinen',
   },
   r6: {
-    en: 'Riding an elevator (any duration)', sv: 'Åka hiss (någon längd)',
+    en: 'Riding an elevator (any duration)', sv: 'Åka hiss (valfri längd)',
     fr: 'Prendre l’ascenseur (n’importe quelle durée)', de: 'Fahrstuhl fahren (jede Dauer)',
   },
 };

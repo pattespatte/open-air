@@ -113,7 +113,7 @@ therapy land better.
 **Öva andning varje dag när du är lugn – även bara två minuter.**
 
 Du kan inte lära dig använda en andningsteknik *under* en panikattack. Färdigheten
-måste repeteras när du är lugn så att den blir en reflex kroppen söker sig till.
+måste repeteras när du är lugn så att den sitter i kroppen.
 Allt annat i appen bygger på den grunden.
 
 ### När du ska använda varje läge
@@ -121,7 +121,7 @@ Allt annat i appen bygger på den grunden.
 #### 🫧 Nu – när ångesten ökar eller när du känner att den är på väg
 
 Öppna i samma ögonblick du märker det första fysiska tecknet (hård bröstkorg,
-grund andning, känslan av att vara "instängd").
+ytlig andning, känslan av att vara ”instängd”).
 
 - Andningscirkeln är standard – tryck för att starta.
 - Om tankarna är för högljudda, byt till fliken **5-4-3-2-1 förankring**.
@@ -141,24 +141,24 @@ Detta är hjärtat i appen. Morgon eller kväll.
 
 Att se den siffran sjunka är vad som bygger tro på metoden.
 
-> Sikta på dagligen, men det är "en tyst anteckning, inte en svit." 3–4
+> Sikta på dagligen, men det är ”en tyst anteckning, inte en svit.” 3–4
 > sessioner i veckan är bra. Att dyka upp betyder mer än längden.
 
 #### 📝 Logg – efter varje ångestögonblick, eller som daglig reflektion
 
-- **Snabb check-in** – när du märker ångest under dagen. Fem sekunder. Under
-  veckor syns mönster: "Jag brukar toppa vid flygplatsens säkerhetskontroll, inte
-  på själva flygningen."
-- **Tankeanteckning** – när en katastroftanke snurrar ("Jag får slut på luft").
+- **Snabb avstämning** – när du märker ångest under dagen. Fem sekunder. Under
+  veckor syns mönster: ”Jag brukar toppa vid flygplatsens säkerhetskontroll, inte
+  på själva flygningen.”
+- **Tankeanteckning** – när en katastroftanke snurrar (”Jag får slut på luft”).
   Gå igenom Situation → Automatisk tanke → Alternativ tanke. Att se tanken på
   papper förminskar den.
-- **Exponeringslogg** – efter varje exponering, även ett mikro-steg som att
+- **Exponeringslogg** – efter varje exponering, även ett mikrosteg som att
   stå nära hissdörrarna. Fångar anticipatorisk vs. topp vs. slut-SUDS, och om din
   förutsägelse stämde (den gör det nästan aldrig).
 
 #### 🪜 Väg – en eller två gånger i veckan, för att planera
 
-Titta på din nuvarande fokuspinne och läs det föreslagna mikro-steget. Besluta:
+Titta på din nuvarande fokuspinne och läs det föreslagna mikrosteget. Besluta:
 *är jag redo att prova det denna vecka?*
 
 - Om ja → gör det och logga det.
@@ -173,9 +173,9 @@ För någon som inte har börjat med verkliga exponeringar ännu:
 | När | Vad |
 |-----|-----|
 | **Dagligen** | 2–5 min Öva (andning). Den icke-förhandlingsbara grunden. |
-| **Dagligen-ish** | Snabb check-in när du märker någon ångest. |
+| **Nästan dagligen** | Snabb avstämning när du märker någon ångest. |
 | **2–3×/vecka** | Tankeanteckning, om en utlösande tanke dyker upp. |
-| **Veckovis** | Öppna Väg, läs nästa mikro-steg, besluta om du ska prova. |
+| **Veckovis** | Öppna Väg, läs nästa mikrosteg, besluta om du ska prova. |
 | **Vid behov** | Nu, i varje panikögonblick. |
 
 ### Tre saker att minnas
@@ -186,7 +186,7 @@ För någon som inte har börjat med verkliga exponeringar ännu:
    bör *inte* vara under en panikattack. Använd Öva dagligen så känns Nu som en
    gammal vän.
 3. **En hög SUDS är data, inte misslyckande.** Loggen är för att se mönster, inte
-   döma dig. Och om du undviker det denna vecka – procrastinering är också en del
+   döma dig. Och om du undviker det denna vecka – att skjuta upp är också en del
    av fobin, inte en dom över dig.
 
 ### Den ärliga gränsen
