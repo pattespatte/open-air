@@ -4,7 +4,7 @@
    Critical: emergency tools must load with no signal.
    =========================================================================== */
 
-const CACHE_NAME = 'openair-v8';
+const CACHE_NAME = 'openair-v9';
 
 const PRECACHE_URLS = [
   './',
