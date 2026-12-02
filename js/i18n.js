@@ -238,7 +238,7 @@ const TRANSLATIONS = {
     'practice.grounding': '5-4-3-2-1 Förankring',
     'practice.grounding.desc': 'En vägledning för att landa i nuet.',
     'practice.havening': 'Havening',
-    'practice.havening.desc': 'En självberöringsövning för att avaktivera oro.',
+    'practice.havening.desc': 'En självberöringsövning för att dämpa oro.',
     'practice.havening.body': 'Havening använder långsam, lugnande beröring på överarmarna, händerna eller ansiktet för att föra hjärnan mot ro.\n\n**Grundövningen:**\n\n1. Tänk på något som känns lugnande – en plats, en person, en känsla av trygghet.\n\n2. Med handflatorna, stryk långsamt längs överarmarna, från axlar till armbågar, vänster och höger samtidigt. Ungefär en gång i sekunden.\n\n3. Håll den lugnande bilden i sinnet. Märk hur lugnet infinner sig.\n\n4. Fortsätt i 2–5 minuter. Det är ingen brådska.\n\nDu kan också gnida handflatorna mot varandra, eller försiktigt stryka pannan och tinningarna.\n\nDet kan kännas konstigt först. Det är okej. Effekten är ofta subtil – en tyst förskjutning, inte en dramatisk.',
     'practice.preSuds': 'Hur känner du dig just nu? (0–10)',
     'practice.postSuds': 'Och nu? (0–10)',
