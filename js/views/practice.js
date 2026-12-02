@@ -27,39 +27,39 @@ export function renderPractice(el, ctx) {
     <h2>${t('practice.choose')}</h2>
     <div class="practice-list stack">
       <button class="practice-item card" data-exercise="478">
-        <div class="practice-item-icon">🌬️</div>
-        <div class="practice-item-body">
-          <div class="practice-item-name">${t('practice.breathing.478')}</div>
-          <div class="practice-item-desc">${t('practice.breathing.478.desc')}</div>
-        </div>
+        <span class="practice-item-icon">🌬️</span>
+        <span class="practice-item-body">
+          <span class="practice-item-name">${t('practice.breathing.478')}</span>
+          <span class="practice-item-desc">${t('practice.breathing.478.desc')}</span>
+        </span>
       </button>
       <button class="practice-item card" data-exercise="box">
-        <div class="practice-item-icon">◽</div>
-        <div class="practice-item-body">
-          <div class="practice-item-name">${t('practice.breathing.box')}</div>
-          <div class="practice-item-desc">${t('practice.breathing.box.desc')}</div>
-        </div>
+        <span class="practice-item-icon">◽</span>
+        <span class="practice-item-body">
+          <span class="practice-item-name">${t('practice.breathing.box')}</span>
+          <span class="practice-item-desc">${t('practice.breathing.box.desc')}</span>
+        </span>
       </button>
       <button class="practice-item card" data-exercise="coherent">
-        <div class="practice-item-icon">🌊</div>
-        <div class="practice-item-body">
-          <div class="practice-item-name">${t('practice.breathing.coherent')}</div>
-          <div class="practice-item-desc">${t('practice.breathing.coherent.desc')}</div>
-        </div>
+        <span class="practice-item-icon">🌊</span>
+        <span class="practice-item-body">
+          <span class="practice-item-name">${t('practice.breathing.coherent')}</span>
+          <span class="practice-item-desc">${t('practice.breathing.coherent.desc')}</span>
+        </span>
       </button>
       <button class="practice-item card" data-exercise="grounding">
-        <div class="practice-item-icon">🌍</div>
-        <div class="practice-item-body">
-          <div class="practice-item-name">${t('practice.grounding')}</div>
-          <div class="practice-item-desc">${t('practice.grounding.desc')}</div>
-        </div>
+        <span class="practice-item-icon">🌍</span>
+        <span class="practice-item-body">
+          <span class="practice-item-name">${t('practice.grounding')}</span>
+          <span class="practice-item-desc">${t('practice.grounding.desc')}</span>
+        </span>
       </button>
       <button class="practice-item card" data-exercise="havening">
-        <div class="practice-item-icon">🤲</div>
-        <div class="practice-item-body">
-          <div class="practice-item-name">${t('practice.havening')}</div>
-          <div class="practice-item-desc">${t('practice.havening.desc')}</div>
-        </div>
+        <span class="practice-item-icon">🤲</span>
+        <span class="practice-item-body">
+          <span class="practice-item-name">${t('practice.havening')}</span>
+          <span class="practice-item-desc">${t('practice.havening.desc')}</span>
+        </span>
       </button>
     </div>
   `;
@@ -359,13 +359,19 @@ const PRACTICE_STYLES = `
   flex-shrink: 0;
 }
 
+.practice-item-body {
+  display: block;
+}
+
 .practice-item-name {
+  display: block;
   font-weight: var(--weight-medium);
   font-size: var(--text-base);
   color: var(--color-text);
 }
 
 .practice-item-desc {
+  display: block;
   font-size: var(--text-sm);
   color: var(--color-text-soft);
   margin-top: var(--space-1);

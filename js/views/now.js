@@ -15,12 +15,12 @@ export function renderNow(el, ctx) {
 
     <div class="now-section now-breathe">
       <button class="breathing-cta" id="start-breathing">
-        <div class="breath-circle" id="breath-circle">
-          <div class="breath-circle-inner">
+        <span class="breath-circle" id="breath-circle">
+          <span class="breath-circle-inner">
             <span class="breath-label" id="breath-label" aria-live="polite">${t('now.breathe')}</span>
             <span class="breath-count" id="breath-count" role="status" aria-live="off"></span>
-          </div>
-        </div>
+          </span>
+        </span>
       </button>
       <p class="breath-hint" id="breath-hint">${t('now.startBreathing')}</p>
     </div>

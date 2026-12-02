@@ -47,7 +47,7 @@ const MICRO_STEPS = {
   },
   r2: {
     en: 'Walk down to a subway station at midday. Just stand at the entrance. Watch trains come and go.',
-    sv: 'Gå ner till en tunnelbanestation mitt på dagen. Stå bara vid ingången. Tåg tåg kommer och går.',
+    sv: 'Gå ner till en tunnelbanestation mitt på dagen. Stå bara vid ingången. Tåg kommer och går.',
     fr: 'Descendez à une station de métro en milieu de journée. Tenez-vous simplement à l’entrée. Regardez les trains passer.',
     de: 'Gehen Sie mittags zu einer U-Bahn-Station. Stellen Sie sich nur an den Eingang. Schauen Sie den Zügen zu, wie sie kommen und gehen.',
   },

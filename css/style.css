@@ -400,6 +400,7 @@ textarea {
 }
 
 .breath-circle-inner {
+  display: block;
   text-align: center;
   color: var(--color-text);
 }

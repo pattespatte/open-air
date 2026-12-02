@@ -53,7 +53,7 @@ function renderNav(activeView) {
     { id: 'path',     icon: '🪜', label: t('nav.path') },
   ];
   return `
-    <nav class="bottom-nav" role="navigation" aria-label="Primary">
+    <nav class="bottom-nav" aria-label="Primary">
       ${items.map(item => `
         <button class="nav-${item.id} ${item.id === activeView ? 'active' : ''}"
                 data-view="${item.id}"
