@@ -6,6 +6,7 @@
 import { t } from '../i18n.js';
 import { store } from '../store.js';
 import { openOverlay, dismissOverlay, mountOverlay } from '../overlay.js';
+import { requestWakeLock, releaseWakeLock } from '../wakelock.js';
 
 export function renderPractice(el, ctx) {
   const sessions = store.getEntriesByType('practice');
@@ -81,11 +82,12 @@ export function renderPractice(el, ctx) {
 
 /* --- Exercise runner (modal-like full view) --- */
 function openExercise(el, ctx, exercise) {
-  // Breathing patterns
+  // Breathing patterns: {p, d, s} — s is the target scale; a hold after an
+  // exhale stays at the exhale size (0.85), so the second box hold is still.
   const PATTERNS = {
-    '478':      [{ p: 'in', d: 4 }, { p: 'hold', d: 7 }, { p: 'out', d: 8 }],
-    'box':      [{ p: 'in', d: 4 }, { p: 'hold', d: 4 }, { p: 'out', d: 4 }, { p: 'hold', d: 4 }],
-    'coherent': [{ p: 'in', d: 5 }, { p: 'out', d: 5 }],
+    '478':      [{ p: 'in', d: 4, s: 1.35 }, { p: 'hold', d: 7, s: 1.35 }, { p: 'out', d: 8, s: 0.85 }],
+    'box':      [{ p: 'in', d: 4, s: 1.35 }, { p: 'hold', d: 4, s: 1.35 }, { p: 'out', d: 4, s: 0.85 }, { p: 'hold', d: 4, s: 0.85 }],
+    'coherent': [{ p: 'in', d: 5, s: 1.35 }, { p: 'out', d: 5, s: 0.85 }],
   };
 
   if (exercise === 'havening') {
@@ -174,9 +176,10 @@ function renderBreathingExercise(el, ctx, exercise, pattern) {
   let breathing = false;
   async function runPhase(phase) {
     const key = phase.p === 'in' ? 'now.breathe.in' : phase.p === 'hold' ? 'now.breathe.hold' : 'now.breathe.out';
-    const scale = phase.p === 'in' ? 1.35 : phase.p === 'hold' ? 1.35 : 0.85;
+    const scale = phase.s;
     label.textContent = t(key);
-    circle.style.transition = reduced ? 'none' : `transform ${phase.d}s cubic-bezier(0.45,0,0.55,1)`;
+    // Hold phases hold the size still — no transition, same scale
+    circle.style.transition = reduced || phase.p === 'hold' ? 'none' : `transform ${phase.d}s cubic-bezier(0.45,0,0.55,1)`;
     circle.style.transform = `scale(${reduced ? 1 : scale})`;
     for (let n = phase.d; n > 0; n--) {
       count.textContent = n;
@@ -186,16 +189,25 @@ function renderBreathingExercise(el, ctx, exercise, pattern) {
     }
   }
   async function loop() {
-    while (breathing && overlay.isConnected) {
-      for (const ph of pattern) {
-        if (!breathing || !overlay.isConnected) return;
-        await runPhase(ph);
+    try {
+      while (breathing && overlay.isConnected) {
+        for (const ph of pattern) {
+          if (!breathing || !overlay.isConnected) return;
+          await runPhase(ph);
+        }
+      }
+    } finally {
+      // Finished or overlay closed mid-exercise — release the wake lock
+      if (breathing) {
+        breathing = false;
+        releaseWakeLock();
       }
     }
   }
   function startBreathing() {
     breathing = true;
     hint.textContent = t('now.breathe.slow');
+    requestWakeLock();
     loop();
     // Stop button — tap circle to finish
     circle.addEventListener('click', finish, { once: true });
@@ -203,6 +215,7 @@ function renderBreathingExercise(el, ctx, exercise, pattern) {
   }
   function finish() {
     breathing = false;
+    releaseWakeLock();
     circle.style.transition = `transform 600ms var(--ease-gentle)`;
     circle.style.transform = 'scale(1)';
     overlay.querySelector('#tap-hint')?.remove();

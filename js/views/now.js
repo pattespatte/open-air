@@ -5,6 +5,7 @@
 
 import { t } from '../i18n.js';
 import { store } from '../store.js';
+import { requestWakeLock, releaseWakeLock } from '../wakelock.js';
 
 export function renderNow(el, ctx) {
   el.innerHTML = `
@@ -186,10 +187,18 @@ function bindBreathing(el) {
   }
 
   async function loop() {
-    while (breathing && el.isConnected) {
-      for (const phase of PHASES) {
-        if (!breathing || !el.isConnected) return;
-        await runPhase(phase);
+    try {
+      while (breathing && el.isConnected) {
+        for (const phase of PHASES) {
+          if (!breathing || !el.isConnected) return;
+          await runPhase(phase);
+        }
+      }
+    } finally {
+      // Navigated away mid-session — release the wake lock
+      if (breathing) {
+        breathing = false;
+        releaseWakeLock();
       }
     }
   }
@@ -198,11 +207,13 @@ function bindBreathing(el) {
     breathing = true;
     hint.textContent = t('now.breathe.slow');
     cta.classList.add('breathing');
+    requestWakeLock();
     loop();
   }
 
   function stop() {
     breathing = false;
+    releaseWakeLock();
     circle.style.transition = `transform 600ms var(--ease-gentle)`;
     circle.style.transform = 'scale(1)';
     label.textContent = t('now.breathe');
